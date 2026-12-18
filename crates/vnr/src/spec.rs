@@ -637,7 +637,7 @@ pub fn manifest() -> Value {
         },
         "mcp_available": false,
         "schema_command": "vnr schema",
-        "context_files": ["AGENTS.md", "CLAUDE.md", "SKILL.md", "CONTRIBUTING.md"],
+        "context_files": ["AGENTS.md", "SKILL.md", "CONTRIBUTING.md"],
     })
 }
 
